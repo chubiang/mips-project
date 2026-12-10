@@ -38,6 +38,7 @@ out/
 .vscode/
 
 ### test 리소스 올리기 방지 ###
+src/test/java/**
 src/test/resources/**
 ### properties ###
 # Properties 파일 무시

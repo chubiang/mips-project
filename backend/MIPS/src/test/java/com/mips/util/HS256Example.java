@@ -17,7 +17,7 @@ public class HS256Example {
             System.out.println("생성된 Secret Key (Base64): " + base64SecretKey);
 
             // 2. 서명할 데이터 (JWT의 경우 Header + "." + Payload 부분에 해당)
-            String dataToSign = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxMjM0NTY3ODkwIiwibmFtZSI6IkpvaG4gRG9lIn0";
+            String dataToSign = "";
 
             // 3. HS256 알고리즘으로 서명(해싱) 생성
             String signature = createHS256Signature(dataToSign, base64SecretKey);
